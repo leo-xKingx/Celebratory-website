@@ -1,0 +1,112 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #10172d,
+    #243b68
+  );
+
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.container {
+  width: min(100%, 480px);
+  padding: 35px 22px;
+  border-radius: 22px;
+
+  background: #ffffff12;
+  border: 1px solid #ffffff25;
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.emoji {
+  font-size: 65px;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+p {
+  color: #dce6ff;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+
+  border: 0;
+  border-radius: 12px;
+
+  background: #00c896;
+  color: #06251e;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: .2s;
+}
+
+button:active {
+  transform: scale(.97);
+}
+
+button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+#status {
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+}
+
+#locationResult {
+  margin-top: 20px;
+  padding: 15px;
+
+  border-radius: 12px;
+  background: #ffffff18;
+
+  text-align: right;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+
+#locationResult[hidden] {
+  display: none;
+}
+
+#locationResult h3 {
+  text-align: center;
+}
+
+#googleMapsLink {
+  display: inline-block;
+  color: #75d9ff;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+#googleMapsLink:hover {
+  text-decoration: underline;
+}
